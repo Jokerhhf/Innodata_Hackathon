@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 4,
+  "function": "progress_bar",
+  "id": "bugfix-8d59567b",
+  "interfaces": [
+    "progress_bar"
+  ],
+  "lines_changed": 2,
+  "module": "todo/formatting.py",
+  "mutation_operator": "minus_to_plus",
+  "negative_control": false,
+  "slug": "progress_bar_minus_to_plus",
+  "title": "Fix progress_bar",
+  "type": "bug_fix"
+}

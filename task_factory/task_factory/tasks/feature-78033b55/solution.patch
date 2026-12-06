@@ -1,0 +1,12 @@
+--- a/todo/formatting.py
++++ b/todo/formatting.py
+@@ -17,3 +17,9 @@
+     filled = int(width * done / total)
+     pct = round(100 * done / total)
+     return "[" + "#" * filled + "-" * (width - filled) + f"] {pct}%"
++
++
++def format_task_list(tasks):
++    if not tasks:
++        return "No tasks."
++    return "\n".join(format_task(t) for t in tasks)

@@ -1,0 +1,346 @@
+[
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 3,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-3b4027ba",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 37,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 18,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-5eebf4dd",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 22,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 14,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-6b8a4af1",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 26,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 5,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-70fb24f2",
+    "module": "todo/formatting.py",
+    "negative_control": false,
+    "pass_to_pass": 35,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "hard",
+    "expected_gate": null,
+    "fail_to_pass": 1,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-81bf6708",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 39,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 4,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-8d59567b",
+    "module": "todo/formatting.py",
+    "negative_control": false,
+    "pass_to_pass": 36,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 3,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-a61218ce",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 37,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "hard",
+    "expected_gate": null,
+    "fail_to_pass": 1,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-d1f8efab",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 39,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 10,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-e43aeab8",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 30,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 5,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "bugfix-fd9ca1a2",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 35,
+    "spec_missing": [],
+    "type": "bug_fix"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 4,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-06d8f960",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 40,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": true,
+    "difficulty": "medium",
+    "expected_gate": null,
+    "fail_to_pass": 8,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-4119f285",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 40,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 6,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-5a59b962",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 40,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": true,
+    "difficulty": "easy",
+    "expected_gate": null,
+    "fail_to_pass": 3,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-78033b55",
+    "module": "todo/formatting.py",
+    "negative_control": false,
+    "pass_to_pass": 40,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": false,
+    "difficulty": "easy",
+    "expected_gate": "G4_deterministic",
+    "fail_to_pass": 3,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": false,
+      "G3_no_regressions": true,
+      "G4_deterministic": false,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-883e671b",
+    "module": "todo/manager.py",
+    "negative_control": true,
+    "pass_to_pass": 44,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": false,
+    "difficulty": "easy",
+    "expected_gate": "G1_baseline_fails",
+    "fail_to_pass": 0,
+    "gates": {
+      "G1_baseline_fails": false,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-9d978f26",
+    "module": "todo/manager.py",
+    "negative_control": true,
+    "pass_to_pass": 41,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": true,
+    "difficulty": "medium",
+    "expected_gate": null,
+    "fail_to_pass": 5,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": true
+    },
+    "id": "feature-c11bd232",
+    "module": "todo/manager.py",
+    "negative_control": false,
+    "pass_to_pass": 40,
+    "spec_missing": [],
+    "type": "feature"
+  },
+  {
+    "accepted": false,
+    "difficulty": "easy",
+    "expected_gate": "G5_spec_alignment",
+    "fail_to_pass": 2,
+    "gates": {
+      "G1_baseline_fails": true,
+      "G2_solution_passes": true,
+      "G3_no_regressions": true,
+      "G4_deterministic": true,
+      "G5_spec_alignment": false
+    },
+    "id": "feature-c469c11c",
+    "module": "todo/manager.py",
+    "negative_control": true,
+    "pass_to_pass": 40,
+    "spec_missing": [
+      "reopen"
+    ],
+    "type": "feature"
+  }
+]

@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -55,7 +55,7 @@
+ 
+     def list_tasks(self, done=None, tag=None):
+         tasks = sorted(self._tasks.values(), key=lambda t: t.id)
+-        if done is None:
++        if done is not None:
+             tasks = [t for t in tasks if t.done == done]
+         if tag is not None:
+             tasks = [t for t in tasks if tag in t.tags]

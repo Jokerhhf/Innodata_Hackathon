@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 3,
+  "function": "overdue",
+  "id": "bugfix-a61218ce",
+  "interfaces": [
+    "overdue"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "drop_not",
+  "negative_control": false,
+  "slug": "overdue_drop_not",
+  "title": "Fix overdue",
+  "type": "bug_fix"
+}

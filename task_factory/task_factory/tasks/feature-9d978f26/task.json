@@ -1,0 +1,12 @@
+{
+  "difficulty": "easy",
+  "expected_gate": "G1_baseline_fails",
+  "id": "feature-9d978f26",
+  "interfaces": [],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "negative_control": true,
+  "slug": "reject_blank_title",
+  "title": "Reject whitespace-only titles (VACUOUS: behaviour already exists)",
+  "type": "feature"
+}

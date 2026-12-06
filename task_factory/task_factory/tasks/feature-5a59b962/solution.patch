@@ -1,0 +1,12 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -74,3 +74,9 @@
+         done = sum(1 for t in self._tasks.values() if t.done)
+         rate = round(done / total * 100, 1) if total else 0.0
+         return {"total": total, "done": done, "pending": total - done, "completion_rate": rate}
++
++    def search(self, query):
++        needle = query.strip().lower()
++        if not needle:
++            raise TodoError("query must not be empty")
++        return [t for t in self.list_tasks() if needle in t.title.lower()]

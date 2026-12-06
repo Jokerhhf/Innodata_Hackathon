@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -45,7 +45,7 @@
+         task = self.get(task_id)
+         if task.done:
+             raise TodoError(f"task already completed: {task_id}")
+-        task.done = False
++        task.done = True
+         return task
+ 
+     def delete(self, task_id):

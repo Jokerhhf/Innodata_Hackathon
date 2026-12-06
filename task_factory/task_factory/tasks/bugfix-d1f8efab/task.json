@@ -1,0 +1,17 @@
+{
+  "difficulty": "hard",
+  "expected_gate": null,
+  "failing_tests": 1,
+  "function": "stats",
+  "id": "bugfix-d1f8efab",
+  "interfaces": [
+    "stats"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "round_digits",
+  "negative_control": false,
+  "slug": "stats_round_digits",
+  "title": "Fix stats",
+  "type": "bug_fix"
+}

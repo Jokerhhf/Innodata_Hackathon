@@ -1,0 +1,22 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -1,6 +1,6 @@
+ """Core todo-list logic."""
+ from dataclasses import dataclass, field
+-from datetime import date
++from datetime import date, timedelta
+ from typing import List, Optional
+ 
+ PRIORITIES = {"low": 1, "medium": 2, "high": 3}
+@@ -74,3 +74,11 @@
+         done = sum(1 for t in self._tasks.values() if t.done)
+         rate = round(done / total * 100, 1) if total else 0.0
+         return {"total": total, "done": done, "pending": total - done, "completion_rate": rate}
++
++    def due_soon(self, today, days):
++        if days < 0:
++            raise TodoError("days must not be negative")
++        limit = today + timedelta(days=days)
++        soon = [t for t in self._tasks.values()
++                if not t.done and t.due is not None and today <= t.due <= limit]
++        return sorted(soon, key=lambda t: (t.due, t.id))

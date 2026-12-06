@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 5,
+  "function": "format_task",
+  "id": "bugfix-70fb24f2",
+  "interfaces": [
+    "format_task"
+  ],
+  "lines_changed": 2,
+  "module": "todo/formatting.py",
+  "mutation_operator": "drop_not",
+  "negative_control": false,
+  "slug": "format_task_drop_not",
+  "title": "Fix format_task",
+  "type": "bug_fix"
+}

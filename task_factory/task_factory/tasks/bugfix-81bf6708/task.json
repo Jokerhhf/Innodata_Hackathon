@@ -1,0 +1,17 @@
+{
+  "difficulty": "hard",
+  "expected_gate": null,
+  "failing_tests": 1,
+  "function": "by_priority",
+  "id": "bugfix-81bf6708",
+  "interfaces": [
+    "by_priority"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "drop_negation",
+  "negative_control": false,
+  "slug": "by_priority_drop_negation",
+  "title": "Fix by_priority",
+  "type": "bug_fix"
+}
