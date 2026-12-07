@@ -1,0 +1,14 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "id": "feature-06d8f960",
+  "interfaces": [
+    "clear_completed"
+  ],
+  "lines_changed": 6,
+  "module": "todo/manager.py",
+  "negative_control": false,
+  "slug": "clear_completed",
+  "title": "Add `TodoManager.clear_completed`",
+  "type": "feature"
+}

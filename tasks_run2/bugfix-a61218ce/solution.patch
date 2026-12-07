@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -63,7 +63,7 @@
+ 
+     def overdue(self, today):
+         late = [t for t in self._tasks.values()
+-                if t.done and t.due is not None and t.due < today]
++                if not t.done and t.due is not None and t.due < today]
+         return sorted(late, key=lambda t: (t.due, t.id))
+ 
+     def by_priority(self):

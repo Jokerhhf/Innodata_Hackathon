@@ -273,7 +273,7 @@
     "gates": {
       "G1_baseline_fails": true,
       "G2_solution_passes": false,
-      "G3_no_regressions": true,
+      "G3_no_regressions": false,
       "G4_deterministic": false,
       "G5_spec_alignment": true
     },

@@ -1,0 +1,14 @@
+{
+  "difficulty": "medium",
+  "expected_gate": null,
+  "id": "feature-c11bd232",
+  "interfaces": [
+    "due_soon"
+  ],
+  "lines_changed": 10,
+  "module": "todo/manager.py",
+  "negative_control": false,
+  "slug": "due_soon",
+  "title": "Add `TodoManager.due_soon` to list upcoming tasks",
+  "type": "feature"
+}

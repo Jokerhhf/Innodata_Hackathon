@@ -1,0 +1,13 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -74,3 +74,10 @@
+         done = sum(1 for t in self._tasks.values() if t.done)
+         rate = round(done / total * 100, 1) if total else 0.0
+         return {"total": total, "done": done, "pending": total - done, "completion_rate": rate}
++
++    def reopen(self, task_id):
++        task = self.get(task_id)
++        if not task.done:
++            raise TodoError(f"task is not completed: {task_id}")
++        task.done = False
++        return task

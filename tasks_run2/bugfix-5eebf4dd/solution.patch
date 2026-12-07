@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -37,7 +37,7 @@
+         return task
+ 
+     def get(self, task_id):
+-        if task_id in self._tasks:
++        if task_id not in self._tasks:
+             raise TodoError(f"no such task: {task_id}")
+         return self._tasks[task_id]
+ 

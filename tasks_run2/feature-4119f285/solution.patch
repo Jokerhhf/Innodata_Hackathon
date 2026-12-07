@@ -1,0 +1,20 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -74,3 +74,17 @@
+         done = sum(1 for t in self._tasks.values() if t.done)
+         rate = round(done / total * 100, 1) if total else 0.0
+         return {"total": total, "done": done, "pending": total - done, "completion_rate": rate}
++
++    def update(self, task_id, title=None, priority=None):
++        task = self.get(task_id)
++        if title is not None:
++            title = title.strip()
++            if not title:
++                raise TodoError("title must not be empty")
++        if priority is not None and priority not in PRIORITIES:
++            raise TodoError(f"invalid priority: {priority}")
++        if title is not None:
++            task.title = title
++        if priority is not None:
++            task.priority = priority
++        return task

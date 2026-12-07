@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -16,7 +16,7 @@
+     title: str
+     priority: str = "medium"
+     due: Optional[date] = None
+-    done: bool = True
++    done: bool = False
+     tags: List[str] = field(default_factory=list)
+ 
+ 

@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -33,7 +33,7 @@
+             raise TodoError(f"invalid priority: {priority}")
+         task = Task(self._next_id, title, priority, due, False, list(tags or []))
+         self._tasks[task.id] = task
+-        self._next_id += 2
++        self._next_id += 1
+         return task
+ 
+     def get(self, task_id):

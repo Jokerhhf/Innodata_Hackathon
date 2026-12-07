@@ -1,0 +1,14 @@
+{
+  "difficulty": "easy",
+  "expected_gate": "G4_deterministic",
+  "id": "feature-883e671b",
+  "interfaces": [
+    "count_by_priority"
+  ],
+  "lines_changed": 6,
+  "module": "todo/manager.py",
+  "negative_control": true,
+  "slug": "count_by_priority_flaky",
+  "title": "Count tasks per priority (FLAKY: tests use unseeded randomness)",
+  "type": "feature"
+}

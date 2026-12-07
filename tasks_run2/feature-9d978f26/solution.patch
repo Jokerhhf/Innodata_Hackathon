@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -7,7 +7,7 @@
+ 
+ 
+ class TodoError(Exception):
+-    """Raised for invalid todo operations."""
++    """Raised for invalid todo operations (e.g. blank titles)."""
+ 
+ 
+ @dataclass

@@ -1,0 +1,12 @@
+{
+  "difficulty": "easy",
+  "expected_gate": "G5_spec_alignment",
+  "id": "feature-c469c11c",
+  "interfaces": [],
+  "lines_changed": 7,
+  "module": "todo/manager.py",
+  "negative_control": true,
+  "slug": "reopen_underspecified",
+  "title": "Reopen completed tasks (UNDER-SPECIFIED: spec never names the API)",
+  "type": "feature"
+}

@@ -1,0 +1,10 @@
+{
+  "candidates": 28,
+  "killed": 27,
+  "mutation_score": 0.964,
+  "seed": 0,
+  "survived": 1,
+  "survivors": [
+    "todo/manager.py:31 drop_not in add"
+  ]
+}

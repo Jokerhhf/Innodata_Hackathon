@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 3,
+  "function": "Task",
+  "id": "bugfix-3b4027ba",
+  "interfaces": [
+    "Task"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "false_to_true",
+  "negative_control": false,
+  "slug": "Task_false_to_true",
+  "title": "Fix Task",
+  "type": "bug_fix"
+}

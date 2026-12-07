@@ -1,0 +1,9 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -72,5 +72,5 @@
+     def stats(self):
+         total = len(self._tasks)
+         done = sum(1 for t in self._tasks.values() if t.done)
+-        rate = round(done / total * 100, 0) if total else 0.0
++        rate = round(done / total * 100, 1) if total else 0.0
+         return {"total": total, "done": done, "pending": total - done, "completion_rate": rate}

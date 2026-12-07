@@ -1,0 +1,14 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "id": "feature-78033b55",
+  "interfaces": [
+    "format_task_list"
+  ],
+  "lines_changed": 6,
+  "module": "todo/formatting.py",
+  "negative_control": false,
+  "slug": "format_task_list",
+  "title": "Add `format_task_list` renderer",
+  "type": "feature"
+}

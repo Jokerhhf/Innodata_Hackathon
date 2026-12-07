@@ -20,7 +20,7 @@
 
 | Task | Planted flaw (gate) | Gates that failed | Outcome |
 |---|---|---|---|
-| feature-883e671b | G4_deterministic | G2_solution_passes, G4_deterministic | rejected |
+| feature-883e671b | G4_deterministic | G2_solution_passes, G3_no_regressions, G4_deterministic | rejected |
 | feature-9d978f26 | G1_baseline_fails | G1_baseline_fails | rejected |
 | feature-c469c11c | G5_spec_alignment | G5_spec_alignment | rejected |
 

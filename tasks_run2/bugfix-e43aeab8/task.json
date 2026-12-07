@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 10,
+  "function": "complete",
+  "id": "bugfix-e43aeab8",
+  "interfaces": [
+    "complete"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "true_to_false",
+  "negative_control": false,
+  "slug": "complete_true_to_false",
+  "title": "Fix complete",
+  "type": "bug_fix"
+}

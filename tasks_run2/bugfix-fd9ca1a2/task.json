@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 5,
+  "function": "list_tasks",
+  "id": "bugfix-fd9ca1a2",
+  "interfaces": [
+    "list_tasks"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "is_not_none",
+  "negative_control": false,
+  "slug": "list_tasks_is_not_none",
+  "title": "Fix list_tasks",
+  "type": "bug_fix"
+}

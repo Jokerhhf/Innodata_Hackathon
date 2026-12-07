@@ -1,0 +1,14 @@
+{
+  "difficulty": "medium",
+  "expected_gate": null,
+  "id": "feature-4119f285",
+  "interfaces": [
+    "update"
+  ],
+  "lines_changed": 14,
+  "module": "todo/manager.py",
+  "negative_control": false,
+  "slug": "update",
+  "title": "Add `TodoManager.update` to edit title and priority",
+  "type": "feature"
+}

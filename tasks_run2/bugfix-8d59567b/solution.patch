@@ -1,0 +1,8 @@
+--- a/todo/formatting.py
++++ b/todo/formatting.py
+@@ -16,4 +16,4 @@
+         return "[" + "-" * width + "] 0%"
+     filled = int(width * done / total)
+     pct = round(100 * done / total)
+-    return "[" + "#" * filled + "-" * (width + filled) + f"] {pct}%"
++    return "[" + "#" * filled + "-" * (width - filled) + f"] {pct}%"

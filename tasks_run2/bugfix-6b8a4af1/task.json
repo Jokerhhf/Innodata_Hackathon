@@ -1,0 +1,17 @@
+{
+  "difficulty": "easy",
+  "expected_gate": null,
+  "failing_tests": 14,
+  "function": "add",
+  "id": "bugfix-6b8a4af1",
+  "interfaces": [
+    "add"
+  ],
+  "lines_changed": 2,
+  "module": "todo/manager.py",
+  "mutation_operator": "incr_by_two",
+  "negative_control": false,
+  "slug": "add_incr_by_two",
+  "title": "Fix add",
+  "type": "bug_fix"
+}

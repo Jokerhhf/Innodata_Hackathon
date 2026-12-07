@@ -1,0 +1,11 @@
+--- a/todo/manager.py
++++ b/todo/manager.py
+@@ -67,7 +67,7 @@
+         return sorted(late, key=lambda t: (t.due, t.id))
+ 
+     def by_priority(self):
+-        return sorted(self._tasks.values(), key=lambda t: (PRIORITIES[t.priority], t.id))
++        return sorted(self._tasks.values(), key=lambda t: (-PRIORITIES[t.priority], t.id))
+ 
+     def stats(self):
+         total = len(self._tasks)

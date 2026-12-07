@@ -1,0 +1,11 @@
+--- a/todo/formatting.py
++++ b/todo/formatting.py
+@@ -4,7 +4,7 @@
+ def format_task(task):
+     box = "x" if task.done else " "
+     text = f"[{box}] #{task.id} {task.title} ({task.priority})"
+-    if task.due is None:
++    if task.due is not None:
+         text += f" due {task.due.isoformat()}"
+     if task.tags:
+         text += " " + " ".join(f"#{t}" for t in task.tags)
