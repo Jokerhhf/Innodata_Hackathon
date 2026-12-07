@@ -11,19 +11,19 @@ def make_workspace(base_files, tests_files):
     for rel, text in base_files.items():
         p = ws / rel
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text)
+        p.write_bytes(text.encode())
     (ws / "tests").mkdir(exist_ok=True)
-    (ws / "tests" / "__init__.py").write_text("")
+    (ws / "tests" / "__init__.py").write_bytes(b"")
     for name, text in tests_files.items():
-        (ws / "tests" / name).write_text(text)
+        (ws / "tests" / name).write_bytes(text.encode())
     return ws
 
 
 def apply_patch(ws, patch_text):
     r = subprocess.run(["patch", "-p1", "--silent", "--no-backup-if-mismatch"],
-                       input=patch_text, text=True, cwd=ws, capture_output=True)
+                       input=patch_text.encode(), cwd=ws, capture_output=True)
     if r.returncode != 0:
-        raise RuntimeError(f"patch failed: {r.stdout}{r.stderr}")
+        raise RuntimeError(f"patch failed: {r.stdout.decode(errors="replace")}{r.stderr.decode(errors="replace")}")
 
 
 def run_tests(ws, timeout=120):

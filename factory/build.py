@@ -106,7 +106,7 @@ def main():
     feats = build_features(out, base, tests)
     bugs, stats = build_bugs(out, base, tests, a.seed, a.max_bugs)
     stats["seed"] = a.seed
-    (out / "build_stats.json").write_text(json.dumps(stats, indent=2, sort_keys=True))
+    (out / "build_stats.json").write_text(json.dumps(stats, indent=2, sort_keys=True), encoding="utf-8")
     print(f"built {len(feats)} feature + {len(bugs)} bug-fix tasks -> {out}  "
           f"(mutation score of existing suite: {stats['mutation_score']})")
 

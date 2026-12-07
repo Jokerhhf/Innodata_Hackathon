@@ -1,5 +1,5 @@
 """Runs inside a workspace; prints {test_id: [status, message]} as JSON on stdout."""
-import json, sys, unittest
+import json, os, sys, unittest
 
 sys.path.insert(0, ".")
 
@@ -30,6 +30,6 @@ class Collect(unittest.TextTestResult):
 
 if __name__ == "__main__":
     suite = unittest.defaultTestLoader.discover("tests", top_level_dir=".")
-    stream = open("/dev/null", "w")
+    stream = open(os.devnull, "w")
     result = unittest.TextTestRunner(stream=stream, resultclass=Collect, verbosity=0).run(suite)
     print(json.dumps(result.out))

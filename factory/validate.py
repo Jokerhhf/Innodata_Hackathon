@@ -85,7 +85,7 @@ def main():
         print(f"{r['id']:<22} {flags}  -> {'ACCEPT' if r['accepted'] else 'REJECT'}")
     if a.json:
         Path(a.json).parent.mkdir(parents=True, exist_ok=True)
-        Path(a.json).write_text(json.dumps(results, indent=2, sort_keys=True))
+        Path(a.json).write_text(json.dumps(results, indent=2, sort_keys=True), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -25,33 +25,33 @@ def make_id(kind, patch, requirements):
 
 def read_package(root):
     root = Path(root)
-    return {str(p.relative_to(root)): p.read_text() for p in sorted(root.glob("todo/*.py"))}
+    return {p.relative_to(root).as_posix(): p.read_text(encoding="utf-8") for p in sorted(root.glob("todo/*.py"))}
 
 
 def read_tests(root):
-    return {p.name: p.read_text() for p in sorted(Path(root).glob("tests/test_*.py"))}
+    return {p.name: p.read_text(encoding="utf-8") for p in sorted(Path(root).glob("tests/test_*.py"))}
 
 
 def write_task(out, meta, base_files, tests_files, patch, requirements):
     d = Path(out) / meta["id"]
     for rel, text in base_files.items():
         (d / "base" / rel).parent.mkdir(parents=True, exist_ok=True)
-        (d / "base" / rel).write_text(text)
+        (d / "base" / rel).write_bytes(text.encode())
     for name, text in tests_files.items():
         (d / "tests").mkdir(parents=True, exist_ok=True)
-        (d / "tests" / name).write_text(text)
-    (d / "solution.patch").write_text(patch)
-    (d / "requirements.md").write_text(requirements)
-    (d / "task.json").write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n")
+        (d / "tests" / name).write_bytes(text.encode())
+    (d / "solution.patch").write_bytes(patch.encode())
+    (d / "requirements.md").write_bytes(requirements.encode())
+    (d / "task.json").write_bytes((json.dumps(meta, indent=2, sort_keys=True) + "\n").encode())
     return d
 
 
 def load_task(d):
     d = Path(d)
-    meta = json.loads((d / "task.json").read_text())
-    base = {str(p.relative_to(d / "base")): p.read_text() for p in sorted((d / "base").rglob("*.py"))}
-    tests = {p.name: p.read_text() for p in sorted((d / "tests").glob("test_*.py"))}
-    return meta, base, tests, (d / "solution.patch").read_text(), (d / "requirements.md").read_text()
+    meta = json.loads((d / "task.json").read_text(encoding="utf-8"))
+    base = {p.relative_to(d / "base").as_posix(): p.read_text(encoding="utf-8") for p in sorted((d / "base").rglob("*.py"))}
+    tests = {p.name: p.read_text(encoding="utf-8") for p in sorted((d / "tests").glob("test_*.py"))}
+    return meta, base, tests, (d / "solution.patch").read_text(encoding="utf-8"), (d / "requirements.md").read_text(encoding="utf-8")
 
 
 def manifest_hash(out):

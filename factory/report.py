@@ -16,8 +16,8 @@ def table(rows, header):
 def main():
     tasks_dir, res_path = Path(sys.argv[1]), Path(sys.argv[2])
     rerun = Path(sys.argv[3]) if len(sys.argv) > 3 else None
-    res = json.loads(res_path.read_text())
-    stats = json.loads((tasks_dir / "build_stats.json").read_text())
+    res = json.loads(res_path.read_text(encoding="utf-8"))
+    stats = json.loads((tasks_dir / "build_stats.json").read_text(encoding="utf-8"))
     real = [r for r in res if not r["negative_control"]]
     neg = [r for r in res if r["negative_control"]]
     acc = [r for r in real if r["accepted"]]
@@ -57,12 +57,12 @@ def main():
     L.append("")
     ops = Counter()
     for r in acc:
-        m = json.loads((tasks_dir / r["id"] / "task.json").read_text())
+        m = json.loads((tasks_dir / r["id"] / "task.json").read_text(encoding="utf-8"))
         if m.get("mutation_operator"):
             ops[m["mutation_operator"]] += 1
     L += [f"Distinct bug-injection operators used: **{len(ops)}** ({', '.join(sorted(ops))})",
           f"Distinct functions targeted by bug-fix tasks: "
-          f"**{len({json.loads((tasks_dir/r['id']/'task.json').read_text()).get('function') for r in acc if r['type']=='bug_fix'})}**", ""]
+          f"**{len({json.loads((tasks_dir/r['id']/'task.json').read_text(encoding="utf-8")).get('function') for r in acc if r['type']=='bug_fix'})}**", ""]
 
     L += ["## Mutants the existing test suite failed to kill", ""]
     L += [f"- `{s}`" for s in stats["survivors"]] or ["- none"]
@@ -74,7 +74,7 @@ def main():
         L += [f"- Run 2 manifest hash: `{h2}`",
               f"- Identical: **{manifest_hash(tasks_dir) == h2}**"]
     L.append("")
-    Path("results/REPORT.md").write_text("\n".join(L))
+    Path("results/REPORT.md").write_text("\n".join(L), encoding="utf-8")
     print("\n".join(L))
 
 
